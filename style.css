@@ -110,3 +110,11 @@ visibility: visible;
   margin-left: 1rem;
 }
 
+
+/* Keys respond to pointerdown: stop text selection and touch gestures
+   (double-tap zoom) from getting in the way of fast playing. */
+.key {
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
