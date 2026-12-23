@@ -1,0 +1,26 @@
+/*
+  Global styles.
+
+  TODO (Step 3): port the styles from ../style.css and ../general-style.css.
+  - Decide: keep one global CSS file like before, or one CSS file per component
+    (e.g. components/PianoKey.css imported inside PianoKey.tsx). Either is fine;
+    be ready to explain why you chose it.
+  - The old ".press" / ".black-press" classes become a className you add
+    when a key is pressed (Step 6).
+*/
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+/* Temporary: makes the empty placeholders visible. Delete when real styles exist. */
+.placeholder {
+  border: 2px dashed #666;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem;
+  color: #aaa;
+}
