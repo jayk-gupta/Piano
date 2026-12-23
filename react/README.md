@@ -31,3 +31,9 @@ src/
   hooks/usePianoAudio.ts   engine <-> React       -> Step 5
   hooks/useKeyboardInput.ts letter keys           -> Step 7
 ```
+
+## Sound credits
+
+Instrument samples (piano, strings, sitar) in `public/sounds/instruments/` are from the
+FluidR3_GM soundfont by Frank Wen via [gleitz/midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts),
+licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). See `public/sounds/instruments/CREDITS.md`.
